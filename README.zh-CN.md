@@ -4,7 +4,7 @@
 SPDP 参与者发现、UDP 多播/单播端点。与 DDS 生态线级兼容——Cyclone
 DDS、eProsima Fast-DDS、ROS 2——零 FFI：包只依赖 `base`。
 
-配套的 [`someip`](https://github.com/turlamai/someip) 包实现
+配套的 [`someip`](https://github.com/turlamai-labs/someip) 包实现
 SOME/IP；两者一起覆盖 Adaptive AUTOSAR 的两大通信绑定，支撑基于
 Racket 的汽车工具链（监听、回放、桥接）。
 
@@ -18,7 +18,7 @@ Racket 的汽车工具链（监听、回放、桥接）。
 | P3 | QoS 子集（reliable、transient-local、keep-last）、编程式 topic 类型 | 完成 |
 | P4 | 工具面：域监控、CDR dissector、回放 | 计划 |
 
-SOME/IP-DDS 桥与 CAN 信号侧拆为独立包：[`someip`](https://github.com/turlamai/someip)
+SOME/IP-DDS 桥与 CAN 信号侧拆为独立包：[`someip`](https://github.com/turlamai-labs/someip)
 和 `dds` 保持协议纯净，`dbc` 包提供 DBC/CAN 信号编解码，`s2s` 是映射
 引擎 + can/someip/dds 三种绑定（RTA-VRTE 信号转服务的用户态实现）。
 SEDP（P2）先行——DDS 数据投递必须过端点发现。
