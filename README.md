@@ -6,7 +6,7 @@ endpoints. Wire-compatible with the DDS ecosystem — Cyclone DDS,
 eProsima Fast-DDS, ROS 2 — with zero FFI: the shipped collection
 depends on `base` alone.
 
-The sibling [`someip`](https://github.com/turlamai/someip) package
+The sibling [`someip`](https://github.com/turlamai-labs/someip) package
 implements SOME/IP; together they cover the two Adaptive AUTOSAR
 communication bindings for Racket-based tooling.
 
@@ -21,7 +21,7 @@ communication bindings for Racket-based tooling.
 | P4 | Tooling: domain monitor, CDR dissector, replay | planned |
 
 The SOME/IP-DDS bridge and the CAN signal side land as separate
-packages: [`someip`](https://github.com/turlamai/someip) + `dds` stay
+packages: [`someip`](https://github.com/turlamai-labs/someip) + `dds` stay
 protocol-pure, a `dbc` package adds DBC/CAN signal codecs, and `s2s`
 is the mapping engine with can/someip/dds bindings (the user-space
 take on RTA-VRTE's Signal-to-Service conversion). SEDP (P2) comes
